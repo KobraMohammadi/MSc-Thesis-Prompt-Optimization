@@ -1,0 +1,150 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+A level-1 auxiliary file: introduction.aux
+Reallocating 'name_of_file' (item size: 1) to 14 items.
+A level-1 auxiliary file: chapter_1.aux
+Reallocating 'name_of_file' (item size: 1) to 14 items.
+A level-1 auxiliary file: chapter_2.aux
+Reallocating 'name_of_file' (item size: 1) to 14 items.
+A level-1 auxiliary file: chapter_3.aux
+Reallocating 'name_of_file' (item size: 1) to 14 items.
+A level-1 auxiliary file: chapter_4.aux
+Reallocating 'name_of_file' (item size: 1) to 14 items.
+A level-1 auxiliary file: chapter_5.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: unsrt-fa.bst
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+Reallocating 'name_of_file' (item size: 1) to 7 items.
+A level-1 auxiliary file: EF.aux
+Reallocating 'name_of_file' (item size: 1) to 7 items.
+A level-1 auxiliary file: FE.aux
+Database file #1: MyReferences.bib
+Repeated entry---line 63 of file MyReferences.bib
+ : %@book{AlbertsEtAl2022
+ :                       ,
+I'm skipping whatever remains of this entry
+Repeated entry---line 72 of file MyReferences.bib
+ : %@book{AlbertsEtAl2022
+ :                       ,
+I'm skipping whatever remains of this entry
+You're missing a field name---line 82 of file MyReferences.bib
+ : 
+ : % author = {Morales, Marcel and Nasrollah Nejad, Abbas and {Yazdan Pour}, Ali Akbar and Zaare-Nahandi, Rashid},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 99 of file MyReferences.bib
+ : 
+ : % author = {Marcel Morales and Ali Akbar {Yazdan Pour} and Rashid Zaare{-}Nahandi},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 113 of file MyReferences.bib
+ : 
+ : % title={Regularity and Free Resolution of Ideals which are Minimal To $d$-Linearity},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+Repeated entry---line 123 of file MyReferences.bib
+ : %@book{AlbertsEtAl2022
+ :                       ,
+I'm skipping whatever remains of this entry
+Repeated entry---line 132 of file MyReferences.bib
+ : %@book{AlbertsEtAl2022
+ :                       ,
+I'm skipping whatever remains of this entry
+You're missing a field name---line 142 of file MyReferences.bib
+ : 
+ : % author = {Morales, Marcel and Nasrollah Nejad, Abbas and {Yazdan Pour}, Ali Akbar and Zaare-Nahandi, Rashid},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 159 of file MyReferences.bib
+ : 
+ : % author = {Marcel Morales and Ali Akbar {Yazdan Pour} and Rashid Zaare{-}Nahandi},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 173 of file MyReferences.bib
+ : 
+ : % title={Regularity and Free Resolution of Ideals which are Minimal To $d$-Linearity},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 185 of file MyReferences.bib
+ : 
+ : % author = {Ali Akbar {Yazdan Pour}},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 199 of file MyReferences.bib
+ : 
+ : % title = {Stability of Betti numbers under reduction processes: Towards chordality of clutters},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 212 of file MyReferences.bib
+ : 
+ : % title={Simplicial orders and chordality},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 221 of file MyReferences.bib
+ : 
+ : % title = {On the blowup of affine spaces along monomial ideals: Tameness},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 234 of file MyReferences.bib
+ : 
+ : % title = {Decomposable clutters and a generalization of Simon's conjecture},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 247 of file MyReferences.bib
+ : 
+ : % title = {Multigraded minimal free resolutions of simplicial subclutters},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+You're missing a field name---line 260 of file MyReferences.bib
+ : 
+ : % title = {Positive matching decompositions of graphs},
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+-- unsrt-fa.bst version 0.5 (2011/07/01) 
+-- This is a BibTeX style for XePersian: http://www.parsilatex.com
+
+Done.
+You've used 6 entries,
+            2198 wiz_defined-function locations,
+            621 strings with 5925 characters,
+and the built_in function-call counts, 1512 in all, are:
+= -- 110
+> -- 86
+< -- 0
++ -- 31
+- -- 25
+* -- 121
+:= -- 240
+add.period$ -- 18
+call.type$ -- 6
+change.case$ -- 6
+chr.to.int$ -- 0
+cite$ -- 6
+duplicate$ -- 56
+empty$ -- 124
+format.name$ -- 25
+if$ -- 342
+int.to.chr$ -- 0
+int.to.str$ -- 6
+missing$ -- 31
+newline$ -- 60
+num.names$ -- 6
+pop$ -- 14
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 16
+stack$ -- 0
+substring$ -- 62
+swap$ -- 6
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 4
+type$ -- 0
+warning$ -- 0
+while$ -- 12
+width$ -- 7
+write$ -- 91
+(There were 17 error messages)

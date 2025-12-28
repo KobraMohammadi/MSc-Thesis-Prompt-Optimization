@@ -1,0 +1,29 @@
+\contentsline {section}{چکیده}{پنج}{section*.1}%
+\contentsline {section}{پیش‌گفتار}{1}{section*.2}%
+\contentsline {chapter}{\numberline {1}عنوان فصل یا پیوست}{2}{chapter.1}%
+\contentsline {chapter}{\numberline {2}مفاهیم پایه}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}مقدمه}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}مفاهیم پردازش زبان طبیعی}{3}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}پردازش زبان طبیعی}{4}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}مدل زبانی}{4}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}مدل‌های زبانی بزرگ}{4}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}مفاهیم پرامپت و مهندسی پرامپت}{5}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}پرامپت}{5}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}مهندسی پرامپت}{5}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4}مفاهیم الگوریتم‌های تکاملی}{6}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}الگوریتم‌های تکاملی}{6}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}الگوریتم ژنتیک}{6}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}بهینه‌سازی پرامپت با الگوریتم‌های تکاملی}{7}{section.2.5}%
+\contentsline {section}{\numberline {2.6}معیارهای ارزیابی عملکرد}{7}{section.2.6}%
+\contentsline {section}{\numberline {2.7}جمع‌بندی}{7}{section.2.7}%
+\contentsline {chapter}{\numberline {3}مروری بر کارهای پیشین}{8}{chapter.3}%
+\contentsline {section}{\numberline {3.1}مقدمه}{8}{section.3.1}%
+\contentsline {section}{\numberline {3.2}روش‌های دستی مهندسی پرامپت}{9}{section.3.2}%
+\contentsline {section}{\numberline {3.3}روش‌های خودکار طراحی پرامپت}{9}{section.3.3}%
+\contentsline {section}{\numberline {3.4}الگوریتم‌های تکاملی در بهینه‌سازی پرامپت}{10}{section.3.4}%
+\contentsline {section}{\numberline {3.5}چارچوب EvoPrompt}{10}{section.3.5}%
+\contentsline {section}{\numberline {3.6}نمایش پرامپت و نقش قالب‌بندی}{11}{section.3.6}%
+\contentsline {section}{\numberline {3.7}جمع‌بندی و جایگاه پژوهش حاضر}{11}{section.3.7}%
+\contentsline {chapter}{\numberline {4}روش پیشنهادی}{13}{chapter.4}%
+\contentsline {section}{واژه‌نامه انگلیسی به فارسی }{16}{section*.3}%
+\contentsline {section}{واژه‌نامه فارسی به انگلیسی }{17}{section*.3}%
